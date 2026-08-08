@@ -34,6 +34,10 @@ NIS2).
 - Registre des risques — `Registre-des-Risques.xlsx`
 - Inventaire des actifs — `Inventaire-des-Actifs.xlsx`
 
+### Appréciation des risques (EBIOS RM)
+- [Guide EBIOS Risk Manager](Guide-EBIOS-RM.md)
+- Classeur des 5 ateliers — `EBIOS-RM.xlsx`
+
 ## Comment l'utiliser
 1. Adaptez chaque modèle à votre contexte (remplacez les `<...>`).
 2. Faites valider les politiques par la direction et diffusez-les.
