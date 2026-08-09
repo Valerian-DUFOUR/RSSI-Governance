@@ -11,11 +11,10 @@
 
 ## Règles (comptes standards)
 - Longueur **minimale : 12 caractères** (14+ recommandé).
-- Complexité : au moins 3 des 4 catégories (majuscule, minuscule, chiffre, spécial).
+- Complexité : majuscule, minuscule, chiffre, spécial.
 - Historique : **24** derniers mots de passe conservés.
-- Verrouillage : après `<10>` tentatives, pendant `<15>` minutes.
-- Expiration : `<pas d'expiration systématique si MFA + détection de compromission>`,
-  sinon `<365 j>`. Changement immédiat en cas de suspicion de compromission.
+- Verrouillage : après `<3>` tentatives, pendant `<15>` minutes.
+- Expiration : `expiration systématique tout les 6 mois` ou `<365 j recommandé>`. Changement immédiat en cas de suspicion de compromission.
 
 ## Règles (comptes à privilèges)
 - Longueur **minimale : 16 caractères**, uniques par compte.
