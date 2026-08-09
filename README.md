@@ -23,7 +23,6 @@ NIS2).
 
 ### Conformité & réglementation
 - [Checklist d'hygiène ANSSI](Checklist-Hygiene-ANSSI.md)
-- [Note de cadrage NIS2](NIS2-Note-de-Cadrage.md)
 - Matrice de conformité ISO 27001 / NIST CSF / CIS / ANSSI — `Matrice-Conformite.xlsx`
 
 ### RGPD
